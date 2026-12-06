@@ -14,7 +14,8 @@ A SQL analysis in a Jupyter Notebook, using sqlite3 and pandas.
 - `images/`: pictures used in the notebook
 
 ## Note !!
-The Part 2 database (`im.db.zip`) is about 60 MB, which is too large to upload here. The notebook shows the saved results from running it aleady so it is no a big prob .
+The Part 2 database (`im.db.zip`) is about 60 MB, which is too large to upload here. The notebook shows the saved results from running it aleady so it is no a big prob.
+the presentation is not included since it was uploaded directly on canvas.
 
 ## How to run
 Install pandas, matplotlib and seaborn, then open the notebook and run all cells.
